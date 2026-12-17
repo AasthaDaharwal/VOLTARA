@@ -1,0 +1,280 @@
+
+.help-page {
+  min-height: 100vh;
+  padding-bottom: 80px;
+  background: #FAF7F2;
+  font-family: "DM Sans", sans-serif;
+}
+
+/* Hero */
+.help-hero {
+  text-align: center;
+  padding: 85px 20px 75px;
+  background: #FFFFFF;
+  border-bottom: 1px solid #E8DED0;
+}
+
+.help-eyebrow {
+  color: #9C7950;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.help-hero h1 {
+  margin: 18px 0 12px;
+  color: #252525;
+  font-size: 44px;
+  font-weight: 600;
+}
+
+.help-hero > p {
+  color: #817A72;
+  font-size: 15px;
+  margin-bottom: 30px;
+}
+
+.help-search {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 560px;
+  margin: auto;
+  padding: 15px 18px;
+  background: #FAF7F2;
+  border: 1px solid #E8DED0;
+  border-radius: 6px;
+  color: #9C7950;
+}
+
+.help-search input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #252525;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.help-search input::placeholder {
+  color: #AAA198;
+}
+
+/* Main Content */
+.help-content {
+  max-width: 1000px;
+  margin: 55px auto;
+  padding: 0 25px;
+}
+
+.help-categories {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 45px;
+}
+
+.help-categories button {
+  padding: 11px 20px;
+  border: 1px solid #E8DED0;
+  border-radius: 30px;
+  background: #FFFFFF;
+  color: #6F685F;
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.help-categories button:hover,
+.help-categories button.active {
+  background: #D4AF65;
+  border-color: #D4AF65;
+  color: #FFFFFF;
+}
+
+/* FAQ Groups */
+.help-category-group {
+  margin-bottom: 38px;
+}
+
+.help-category-group h2 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+  color: #252525;
+  font-size: 21px;
+  font-weight: 600;
+}
+
+.help-category-group h2 svg {
+  color: #9C7950;
+}
+
+.help-faq-item {
+  margin-bottom: 12px;
+  overflow: hidden;
+  background: #FFFFFF;
+  border: 1px solid #E8DED0;
+  border-radius: 7px;
+}
+
+.help-question {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 20px 22px;
+  background: transparent;
+  border: none;
+  color: #252525;
+  text-align: left;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.help-question svg {
+  flex-shrink: 0;
+  color: #9C7950;
+  transition: transform 0.3s ease;
+}
+
+.help-question svg.rotated {
+  transform: rotate(180deg);
+}
+
+.help-answer {
+  padding: 0 22px 20px;
+  color: #817A72;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* Empty Search */
+.help-empty {
+  text-align: center;
+  padding: 55px 20px;
+  color: #817A72;
+  background: #FFFFFF;
+  border: 1px solid #E8DED0;
+  border-radius: 8px;
+}
+
+.help-empty svg {
+  color: #9C7950;
+}
+
+.help-empty h3 {
+  color: #252525;
+  margin: 15px 0 8px;
+}
+
+.help-empty p {
+  font-size: 13px;
+}
+
+/* Contact Support */
+.help-contact {
+  max-width: 950px;
+  margin: 70px auto 0;
+  padding: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  background: #FFFFFF;
+  border: 1px solid #E8DED0;
+  border-radius: 9px;
+}
+
+.help-contact h2 {
+  margin: 12px 0 8px;
+  color: #252525;
+  font-size: 25px;
+}
+
+.help-contact p {
+  color: #817A72;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.help-contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.help-contact-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 17px;
+  background: #D4AF65;
+  border: 1px solid #D4AF65;
+  border-radius: 5px;
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.help-contact-actions a:hover {
+  background: #9C7950;
+  border-color: #9C7950;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .help-hero {
+    padding: 60px 20px;
+  }
+
+  .help-hero h1 {
+    font-size: 34px;
+  }
+
+  .help-contact {
+    margin: 45px 20px 0;
+    padding: 28px 22px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .help-hero h1 {
+    font-size: 29px;
+  }
+
+  .help-categories {
+    justify-content: flex-start;
+  }
+
+  .help-question {
+    padding: 17px;
+    font-size: 13px;
+  }
+
+  .help-answer {
+    padding: 0 17px 17px;
+  }
+
+  .help-contact-actions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .help-contact-actions a {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
