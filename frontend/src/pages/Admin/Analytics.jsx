@@ -22,7 +22,7 @@ import {
 } from "recharts";
 import "./Analytics.css";
 
-const API_URL = "http://localhost:5000/api/orders/analytics";
+const API_URL = `${import.meta.env.VITE_API_URL || "http://localhost:5000"}/api/orders/analytics`;
 
 const STATUS_COLORS = [
   "#D4AF65",

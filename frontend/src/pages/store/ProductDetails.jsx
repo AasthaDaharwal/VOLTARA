@@ -5,6 +5,7 @@ import { Link } from "react-router-dom";
 import "./ProductDetails.css";
 import { useCart } from "../../context/CartContext";
 import { useWishlist } from "../../context/WishlistContext";
+import API_URL from "../../api";
 
 
 function ProductDetails() {
@@ -21,7 +22,7 @@ function ProductDetails() {
     const fetchProduct = async () => {
       try {
         const response = await fetch(
-          `http://localhost:5000/api/products/${id}`
+          `${API_URL}/api/products/${id}`
         );
 
         const data = await response.json();

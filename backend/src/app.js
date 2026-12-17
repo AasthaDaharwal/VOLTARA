@@ -13,7 +13,10 @@ const orderRoutes = require("./routes/orderRoutes");
 
 // Middleware
 app.use(cors({
-    origin: "http://localhost:5173"
+    origin: [
+        "http://localhost:5173",
+        "https://voltara-pink.vercel.app"
+    ]
 }));
 
 app.use(express.json());

@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 import { useCart } from "../../context/CartContext";
 import { Link } from "react-router-dom";
+import API_URL from "../../api";
 import {
   ArrowRight,
   ShieldCheck,
@@ -23,8 +24,8 @@ function Home() {
     const fetchProducts = async () => {
       try {
         const response = await fetch(
-          "http://localhost:5000/api/products"
-        );
+  `${API_URL}/api/products`
+);
 
         if (!response.ok) {
           throw new Error("Unable to load products.");

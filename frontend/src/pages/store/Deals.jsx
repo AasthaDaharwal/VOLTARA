@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { ShoppingBag, Tag, ArrowRight, Package } from "lucide-react";
 import "./Deals.css";
+import API_URL from "../../api";
 
 function Deals() {
   const [products, setProducts] = useState([]);
@@ -11,7 +12,7 @@ function Deals() {
   useEffect(() => {
     const fetchDeals = async () => {
       try {
-        const response = await fetch("http://localhost:5000/api/products");
+        const response = await fetch(`${API_URL}/api/products`);
         const data = await response.json();
 
         if (data.success) {

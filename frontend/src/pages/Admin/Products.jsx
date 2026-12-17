@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 import { Search, Plus, Pencil, Trash2, Package, X } from "lucide-react";
 import "./Products.css";
+import API_URL from "../../api";
 
 const initialForm = {
   name: "",
@@ -23,7 +24,7 @@ function Products() {
 
   const fetchProducts = async () => {
     try {
-      const response = await fetch("http://localhost:5000/api/products");
+      const response = await fetch(`${API_URL}/api/products`);
       const data = await response.json();
 
       if (data.success) {
@@ -67,7 +68,7 @@ function Products() {
     try {
       const token = localStorage.getItem("token");
 
-      const response = await fetch("http://localhost:5000/api/products", {
+      const response = await fetch(`${API_URL}/api/products`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -107,15 +108,15 @@ function Products() {
     try {
       const token = localStorage.getItem("token");
 
-      const response = await fetch(
-        `http://localhost:5000/api/products/${id}`,
-        {
-          method: "DELETE",
-          headers: {
-            Authorization: `Bearer ${token}`,
-          },
-        }
-      );
+     const response = await fetch(
+  `${API_URL}/api/products/${id}`,
+  {
+    method: "DELETE",
+    headers: {
+      Authorization: `Bearer ${token}`,
+    },
+  }
+);
 
       const data = await response.json();
 

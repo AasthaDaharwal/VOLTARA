@@ -8,7 +8,7 @@ import {
 } from "lucide-react";
 import "./Orders.css";
 
-const API_URL = "http://localhost:5000/api/orders";
+const API_URL = `${import.meta.env.VITE_API_URL || "http://localhost:5000"}/api/orders`;
 
 function Orders() {
   const [orders, setOrders] = useState([]);

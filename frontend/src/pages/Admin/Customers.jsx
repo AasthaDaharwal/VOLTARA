@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 import { Search, Users, Mail, CalendarDays } from "lucide-react";
 import "./Customers.css";
+import API_URL from "../../api";
 
 function Customers() {
   const [customers, setCustomers] = useState([]);
@@ -14,13 +15,13 @@ function Customers() {
         const token = localStorage.getItem("token");
 
         const response = await fetch(
-          "http://localhost:5000/api/auth/customers",
-          {
-            headers: {
-              Authorization: `Bearer ${token}`,
-            },
-          }
-        );
+  `${API_URL}/api/auth/customers`,
+  {
+    headers: {
+      Authorization: `Bearer ${token}`,
+    },
+  }
+);
 
         const data = await response.json();
 
